@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+       
+      <bean class="org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor"></bean>
+       <bean id="a" class="com.model.Address" >
+       <property name="city" value="Latur"></property> 
+       <property name="state" value="maha"></property>  
+       </bean>
+       <bean id="st" class="com.model.Student" >
+       <property name="id" value="101"></property> 
+       <property name="name" value="sanky"></property>
+        
+       </bean>
+       
+</beans>
